@@ -1,0 +1,12 @@
+# 依赖
+node_modules/
+
+# 环境变量：千万不要上传，密钥会泄露
+.env
+.env.local
+.env.*.local
+
+# Vercel / 本地缓存
+.vercel
+.DS_Store
+*.log
